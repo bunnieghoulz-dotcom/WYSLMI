@@ -1,0 +1,10 @@
+:root {
+}
+
+.unity-base-slider--horizontal {
+    font-size: 7px;
+}
+
+#MySlider Label {
+    display: none;
+}
